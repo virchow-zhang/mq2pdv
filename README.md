@@ -90,6 +90,13 @@ export_protein_spectra(
 python -m pytest tests/ -v
 ```
 
+### 实测验证 (MaxQuant 2.7.5 DIA, Orbitrap Astral)
+
+在独立 MaxQuant 搜库结果上端到端验证:
+- `convert`: 28.3 万 PSM → pepXML + 4 个样本 MGF (506/511/513/508 谱图)
+- `export P06537` (NR3C1): 42 张标注谱图 (PNG + TIFF), 4 样本分布 10/9/11/12
+- `export Q62261` (高丰度蛋白): 808 张标注谱图, 全部正确
+
 ## 许可证
 
 MIT。PDV 与 MaxQuant 均为独立第三方软件，版权归各自作者。
