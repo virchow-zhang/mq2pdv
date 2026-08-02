@@ -1,0 +1,4 @@
+pandas>=1.5
+numpy>=1.23
+# 可选: 用于从 mzML/mzXML 提取谱图
+# pyteomics>=4.5

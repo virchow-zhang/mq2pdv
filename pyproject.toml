@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mq2pdv"
+version = "0.1.0"
+description = "Bridge MaxQuant DIA (2.7+) search results to PDV spectrum visualization"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "pandas>=1.5",
+    "numpy>=1.23",
+]
+
+[project.optional-dependencies]
+spectra = ["pyteomics>=4.5"]
+
+[tool.setuptools]
+packages = ["mq2pdv"]
